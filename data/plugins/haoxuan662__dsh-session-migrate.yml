@@ -1,0 +1,6 @@
+url: https://github.com/haoxuan662/dsh-session-migrate
+name: haoxuan662/dsh-session-migrate
+category: session
+description:
+  en: Moves a DeepSeek Harness session and its subagent logs to another workspace, with backup, verification, and restore.
+  zh: 将 DeepSeek Harness 会话及其子代理日志迁移到另一个工作区，并提供备份、校验与撤销。
